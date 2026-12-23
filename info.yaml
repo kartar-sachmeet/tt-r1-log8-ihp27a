@@ -1,0 +1,40 @@
+project:
+  title: "R1 Log8 weight reuse"
+  author: "Sachmeet Singh Bhatia (Kartar AI Labs)"
+  discord: ""
+  description: "Two four-term signed Log8 dot products with resident weights and Q14 readback"
+  language: "SystemVerilog"
+  clock_hz: 25000000
+  tiles: "1x1"
+  top_module: "tt_um_r1_log8_reuse"
+  source_files:
+    - "pe.sv"
+    - "tt_um_r1_log8_reuse.sv"
+
+pinout:
+  ui[0]: "payload 0 / start mode"
+  ui[1]: "payload 1"
+  ui[2]: "payload 2"
+  ui[3]: "payload 3"
+  ui[4]: "payload 4"
+  ui[5]: "payload 5"
+  ui[6]: "payload 6"
+  ui[7]: "payload 7"
+  uo[0]: "read data 0"
+  uo[1]: "read data 1"
+  uo[2]: "read data 2"
+  uo[3]: "read data 3"
+  uo[4]: "read data 4"
+  uo[5]: "read data 5"
+  uo[6]: "read data 6"
+  uo[7]: "read data 7"
+  uio[0]: "opcode 0"
+  uio[1]: "opcode 1"
+  uio[2]: "opcode 2"
+  uio[3]: "opcode 3"
+  uio[4]: "lane 0"
+  uio[5]: "lane 1"
+  uio[6]: "lane 2"
+  uio[7]: "reload on read"
+
+yaml_version: 6
