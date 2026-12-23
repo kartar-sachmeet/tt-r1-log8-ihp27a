@@ -49,7 +49,7 @@ RP2040 outputs. Pulse the project clock once per command.
    then 00 00 FF FF, representing +4 and -4. Repeat from step 3 to reuse.
 5. For automated testing use the repository's host/rp2040_bridge.py
    and host/run_tiny_llm.py over USB. Start with single pulses. Official
-   shuttle hardening qualifies the 25 MHz (40 ns) project clock target.
+   shuttle hardening qualifies the 50 MHz (20 ns) project clock target.
 
 ## External hardware
 
