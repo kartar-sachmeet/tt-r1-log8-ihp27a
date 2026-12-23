@@ -4,8 +4,8 @@ cd "$(dirname "$0")/.."
 docker run --rm --network none -v "$PWD:/tt:ro" -w /tmp ghcr.io/librelane/librelane:3.0.17 sh -ec '
   iverilog -g2012 -DSMOKE -s tb -o smoke /tt/src/*.sv /tt/test/tb.v
   vvp smoke
-  yosys -q -p "read_verilog -sv /tt/src/*.sv; hierarchy -check -top tt_um_r1_log8_reuse; proc; opt; select -assert-none t:\$mul"
-  verilator --lint-only --top-module tt_um_r1_log8_reuse /tt/src/*.sv
+  yosys -q -p "read_verilog -sv /tt/src/*.sv; hierarchy -check -top tt_um_kartar_r1_log8; proc; opt; select -assert-none t:\$mul"
+  verilator --lint-only --top-module tt_um_kartar_r1_log8 /tt/src/*.sv
 '
 
 # The image has the Nix compiler wrapper but no make executable.

@@ -1,7 +1,7 @@
 `default_nettype none
 // Direct pe.sv only (no PE_PIPE). Read lane uio[6:4], byte opcode 4..7.
 // Bit 7 on result reads simultaneously appends a replacement weight.
-module tt_um_r1_log8_reuse #(
+module tt_um_kartar_r1_log8 #(
     parameter integer N_LANES = 2, // 1..8
     parameter integer TERMS = 4    // 2, 4, 8 or 16
 ) (

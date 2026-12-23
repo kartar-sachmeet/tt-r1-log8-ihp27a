@@ -6,10 +6,10 @@ project:
   language: "SystemVerilog"
   clock_hz: 50000000
   tiles: "1x1"
-  top_module: "tt_um_r1_log8_reuse"
+  top_module: "tt_um_kartar_r1_log8"
   source_files:
     - "pe.sv"
-    - "tt_um_r1_log8_reuse.sv"
+    - "tt_um_kartar_r1_log8.sv"
 
 pinout:
   ui[0]: "payload 0 / start mode"

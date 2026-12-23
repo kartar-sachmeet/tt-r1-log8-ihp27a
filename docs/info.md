@@ -36,7 +36,7 @@ Clear reload on retries. Finish both reads before starting another vector.
 
 ## How to test
 
-Select tt_um_r1_log8_reuse on the demo board with RP2040 control, automatic
+Select tt_um_kartar_r1_log8 on the demo board with RP2040 control, automatic
 clock stopped and all switches off. Set all eight bidirectional pins to
 RP2040 outputs. Pulse the project clock once per command.
 

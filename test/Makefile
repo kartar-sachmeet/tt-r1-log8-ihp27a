@@ -2,7 +2,7 @@ SIM ?= icarus
 FST ?= -fst
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(CURDIR)/../src
-PROJECT_SOURCES = pe.sv tt_um_r1_log8_reuse.sv
+PROJECT_SOURCES = pe.sv tt_um_kartar_r1_log8.sv
 
 ifneq ($(GATES),yes)
 
