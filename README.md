@@ -1,7 +1,7 @@
 # R1 Log8 weight reuse
 
-A 1×1 SKY130 Tiny Tapeout design. See the [datasheet](docs/info.md) for
-the pin protocol and a manual test. The [SKY template](https://github.com/TinyTapeout/ttsky-verilog-template/tree/9b7c4c5441c83268b3e53596b471a4e92a3e2ab5)
+A 1×1 IHP 27a (ihp-sg13cmos5l) Tiny Tapeout design. See the [datasheet](docs/info.md) for
+the pin protocol and a manual test. The [IHP template](https://github.com/TinyTapeout/ttihp-verilog-template)
 workflows, configuration, Makefile and testbench were adapted under
 [Apache 2.0](LICENSE.template). The R1 design and driver use [MIT](LICENSE).
 

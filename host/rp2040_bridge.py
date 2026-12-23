@@ -10,7 +10,7 @@ def serve(tt):
     tt.mode = RPMode.ASIC_RP_CONTROL
     tt.clock_project_stop()
     tt.uio_oe_pico.value = 0
-    if not tt.shuttle.tt_um_r1_log8_reuse.enable():
+    if not tt.shuttle.tt_um_kartar_r1_log8.enable():
         raise RuntimeError("Project selection failed")
     tt.clock_project_stop()
     tt.pins.project_clk_driven_by_RP2(True)

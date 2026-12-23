@@ -12,9 +12,9 @@ async def reuse(dut):
         dut.rst_n.value = 1 - reset
         dut.ui_in.value = payload
         dut.uio_in.value = op
-        await Timer(20, unit="ns")
+        await Timer(10, unit="ns")
         dut.clk.value = 1
-        await Timer(19, unit="ns")
+        await Timer(9, unit="ns")
         assert int(dut.uo_out.value) == expected, (op, payload, expected)
         assert int(dut.uio_out.value) == int(dut.uio_oe.value) == 0
         await Timer(1, unit="ns")

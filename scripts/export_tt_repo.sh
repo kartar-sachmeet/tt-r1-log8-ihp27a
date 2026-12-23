@@ -7,7 +7,7 @@ dest=$(cd "$dest" && pwd)
 cd "$root"
 # Allowlist keeps build products, virtual environments and model files out.
 files=(.github/workflows/{docs,gds,test}.yaml .gitignore LICENSE LICENSE.template
-       README.md info.yaml docs/info.md src/{config.json,pe.sv,tt_um_r1_log8_reuse.sv}
+       README.md info.yaml docs/info.md src/{config.json,pe.sv,tt_um_kartar_r1_log8.sv}
        test/{Makefile,requirements.txt,run_icarus.sh,tb.v,test.py}
        host/{protocol.py,rp2040_bridge.py,run_tiny_llm.py,stream.sv,verify_deepseek_slice.py}
        scripts/export_tt_repo.sh)

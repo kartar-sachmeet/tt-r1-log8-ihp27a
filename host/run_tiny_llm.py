@@ -150,7 +150,7 @@ def main():
         + (8 * n + 4 * f) / args.usb_Bps
     )
     print(
-        f"25 MHz pin-only ceiling={args.steps * 25e6 / n:.4g} tok/s, "
+        f"50 MHz pin-only ceiling={args.steps * 50e6 / n:.4g} tok/s, "
         f"RP2040 estimate={args.steps / seconds:.4g} tok/s "
         f"({args.edge_us} us/edge, {args.frame_ms} ms/frame, {args.usb_Bps} B/s)"
     )
